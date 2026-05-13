@@ -1,0 +1,14 @@
+{
+  "name": "job-application-toolkit",
+  "version": "0.3.0",
+  "description": "End-to-end toolkit for senior PM job applications. Skills for fit analysis, targeted ATS-aware CV revamps, full pivot revamps, per-role application-form drafting, and cover letters. v0.3.0 adds the cv-revamp-targeted v5 redo: structured JD profile, JD-keyword extrapolation budget, recency-weighted agent prompts, and UNSUPPORTED gap surfacing for the cover-letter handoff.",
+  "keywords": [
+    "cv",
+    "resume",
+    "ats",
+    "cover-letter",
+    "job-application",
+    "career",
+    "product-management"
+  ]
+}

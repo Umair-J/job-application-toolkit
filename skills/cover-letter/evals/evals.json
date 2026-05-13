@@ -1,0 +1,23 @@
+{
+  "skill_name": "cover-letter",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I want to write a cover letter for a Senior Product Manager role at Stripe. Here's the JD: 'We're looking for a Senior PM to lead our payments platform team. You'll define strategy for merchant-facing APIs, work cross-functionally with engineering and design, and drive adoption of new payment methods. Requirements: 8+ years PM experience, platform/API experience, payments or fintech preferred.' My background: 13 years PM at Microsoft and Amazon, led AI/ML platform development, built advertising APIs. My motivation: 1) I love building developer platforms that scale, 2) Stripe's mission to increase internet GDP aligns with my work in financial inclusion through Akhuwat, 3) I want to bring my API platform expertise from big tech to a company where PMs have more direct impact.",
+      "expected_output": "A .docx cover letter that is warm, concise (<400 words), connects platform/API experience to Stripe's needs, mentions financial inclusion motivation authentically, and includes an HR review score of 7+/10",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Help me apply to this role. Company: EY Parthenon, Role: Senior Manager, Technology Strategy & Transformation. I'll paste the JD later but basically it's a consulting role helping Fortune 500 companies with digital transformation and AI strategy. My resume highlights: 13 years at Microsoft and Amazon in PM leadership, deep AI/ML expertise, launched 3G networks at Jazz Telecom in Pakistan. Key motivation points: 1) Want to transition from building to advising — multiply my impact across industries, 2) My emerging markets experience (Pakistan telecom, microfinance) gives me a lens most consultants lack, 3) I've already been doing internal consulting at Amazon — building mechanisms that teams adopt org-wide.",
+      "expected_output": "A .docx cover letter that frames the big-tech-to-consulting transition compellingly, highlights emerging markets differentiator, warm tone, <400 words, HR score 7+/10",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "write a cover letter for a VP of Product at an early stage AI startup called Nexus AI. They're building agentic workflow tools for enterprises. The hiring manager is Sarah Chen. Here's what I want to highlight: my hands-on experience building AI/ML platforms at Microsoft, my current work as technical advisor at AIDE AI, and my entrepreneurial side building GreenLight AI. I'll paste my full resume in the next message.",
+      "expected_output": "Should ask for the resume before proceeding, address 'Dear Sarah', produce a startup-appropriate cover letter that emphasizes builder mentality and AI depth, <400 words, HR score 7+/10",
+      "files": []
+    }
+  ]
+}

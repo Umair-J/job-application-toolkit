@@ -1,0 +1,28 @@
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# User-generated artifacts (avoid committing real CVs/cover letters)
+*.docx
+*.pdf
+!docs/**/*.docx
+!docs/**/*.pdf
+
+# Run logs and tmp output
+cv-revamp-*-log-*.md
+cv-revamp-log-*.md
+/tmp/
+outputs/
